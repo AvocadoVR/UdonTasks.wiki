@@ -1,6 +1,3 @@
-># Types Of Task Functions
-<br>
-
 # Task
 ![image](https://github.com/user-attachments/assets/4bf59a8a-6bfb-459d-a49a-ba4a308d221e)
 
